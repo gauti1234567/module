@@ -4,6 +4,12 @@ rg_s = {
     location = "centralindia"
 
   }
+
+   rg2 = {
+    name     = "rg-241"
+    location = "centralindia"
+
+  }
 }
 
 vnet = {
